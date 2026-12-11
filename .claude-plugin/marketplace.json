@@ -43,25 +43,6 @@
         "ml-dsa",
         "audit"
       ]
-    },
-    {
-      "name": "citadel-platform",
-      "source": {
-        "source": "github",
-        "repo": "Northwind-Cipher/northwind-cipher"
-      },
-      "description": "The full Citadel workflow: discover TLS/SSH cryptography, CycloneDX CBOM, 14-day post-quantum migration plan, hybrid ML-KEM gateway, signed acceptance report and offline verification. Requires a NorthWind Cipher licence; verify is free.",
-      "version": "0.1.0",
-      "license": "BUSL-1.1",
-      "category": "security",
-      "keywords": [
-        "post-quantum",
-        "ml-kem",
-        "cbom",
-        "tls",
-        "gateway",
-        "evidence"
-      ]
     }
   ]
 }
