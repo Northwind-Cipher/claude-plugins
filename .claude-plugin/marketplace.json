@@ -1,6 +1,9 @@
 {
   "name": "northwind-cipher",
-  "owner": { "name": "NorthWind Cipher", "url": "https://northwind-cipher.netlify.app/" },
+  "owner": {
+    "name": "NorthWind Cipher",
+    "url": "https://northwind-cipher.netlify.app/"
+  },
   "metadata": {
     "description": "Post-quantum security plugins for Claude Code from NorthWind Cipher. Free for developers; production use by businesses is licensed.",
     "version": "0.1.0"
@@ -8,21 +11,57 @@
   "plugins": [
     {
       "name": "bastion",
-      "source": { "source": "github", "repo": "Northwind-Cipher/bastion" },
+      "source": {
+        "source": "github",
+        "repo": "Northwind-Cipher/bastion"
+      },
       "description": "Post-quantum cryptographic migration: find cryptography, rate quantum risk, write a CycloneDX CBOM, plan the migration and propose reviewable upgrades.",
       "version": "0.1.0",
       "license": "BUSL-1.1",
       "category": "security",
-      "keywords": ["post-quantum", "pqc", "cbom", "ml-kem", "migration"]
+      "keywords": [
+        "post-quantum",
+        "pqc",
+        "cbom",
+        "ml-kem",
+        "migration"
+      ]
     },
     {
       "name": "citadel",
-      "source": { "source": "github", "repo": "Northwind-Cipher/citadel" },
+      "source": {
+        "source": "github",
+        "repo": "Northwind-Cipher/citadel"
+      },
       "description": "Cryptographic posture as evidence: seal BASTION assessments and policy decisions into a post-quantum signed, append-only log and verify it offline.",
       "version": "0.1.0",
       "license": "BUSL-1.1",
       "category": "security",
-      "keywords": ["evidence", "transparency-log", "ml-dsa", "audit"]
+      "keywords": [
+        "evidence",
+        "transparency-log",
+        "ml-dsa",
+        "audit"
+      ]
+    },
+    {
+      "name": "citadel-platform",
+      "source": {
+        "source": "github",
+        "repo": "Northwind-Cipher/northwind-cipher"
+      },
+      "description": "The full Citadel workflow: discover TLS/SSH cryptography, CycloneDX CBOM, 14-day post-quantum migration plan, hybrid ML-KEM gateway, signed acceptance report and offline verification. Requires a NorthWind Cipher licence; verify is free.",
+      "version": "0.1.0",
+      "license": "BUSL-1.1",
+      "category": "security",
+      "keywords": [
+        "post-quantum",
+        "ml-kem",
+        "cbom",
+        "tls",
+        "gateway",
+        "evidence"
+      ]
     }
   ]
 }
